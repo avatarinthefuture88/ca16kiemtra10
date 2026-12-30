@@ -1,0 +1,11 @@
+[
+  {
+    "id": "essay_py_1798598815386_0",
+    "lesson": "Python",
+    "level": "Thực hành",
+    "mode": "python_idle",
+    "question": "Hãy viết chương trình Python thực hiện các yêu cầu sau:\n-\tNhập vào 2 số nguyên bất kì bàn phím.\n-\tIn ra màn hình tích 2 số nguyên trên\n-\tKiểm tra tổng 2 số nguyên trên có chia hết cho 4 hay không?",
+    "starterCode": "# Viết code tại đây\n",
+    "rubric": ""
+  }
+]
